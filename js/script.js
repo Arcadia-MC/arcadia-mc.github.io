@@ -43,18 +43,22 @@ const config = {
 
     },
     adminTeamPage: {
-        admins: [
+        'Conseil': [
             {
                 inGameName: "Neplex",
-                rank: "Admin",
+                rank: "Admin / Hebergeur",
             },
             {
                 inGameName: "EpioneChlorys",
-                rank: "Admin",
+                rank: "Moderateur / Developpeur",
             }
         ],
         
-        staff: [
+        'Staff': [
+            {
+                inGameName: "Usapii",
+                rank: "Historien / Developpeur",
+            },
             {
                 inGameName: "Aela__",
                 rank: "Gardienne",
@@ -64,10 +68,6 @@ const config = {
                 inGameName: "Zoryynn",
                 rank: "Gardien",
                 rankColor: "rgba(3, 3, 255, 1)",
-            },
-            {
-                inGameName: "Usapii",
-                rank: "Historien",
             }
         ]
     },
